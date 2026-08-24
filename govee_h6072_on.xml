@@ -1,0 +1,8 @@
+<macro name="govee_h6072_on" icon="LED_ON">
+   <assert-service description="Govee control service" uuid="00010203-0405-0607-0809-0a0b0c0d1910">
+      <assert-characteristic description="Govee command characteristic" uuid="00010203-0405-0607-0809-0a0b0c0d2b11">
+         <property name="WRITE" requirement="MANDATORY"/>
+      </assert-characteristic>
+   </assert-service>
+   <write description="Power ON (0x33 0x01 0x01, XOR checksum 0x33)" service-uuid="00010203-0405-0607-0809-0a0b0c0d1910" characteristic-uuid="00010203-0405-0607-0809-0a0b0c0d2b11" value="3301010000000000000000000000000000000033" type="WRITE_REQUEST"/>
+</macro>
